@@ -13,3 +13,70 @@ Using SQL, Python, and Power BI, this project covers the complete data analytics
 **Tools:** SQL Server, Python, Power BI
 
 **Project Type:** End-to-End Data Analytics
+## Business Problem
+
+Retail businesses need to understand sales patterns and the factors affecting store performance to improve operational efficiency.
+
+This project aims to address the following business questions:
+
+1. How does sales performance vary across different stores?
+2. How do promotions influence daily sales?
+3. How do weekdays, weekends, and holidays affect sales performance?
+4. Which stores have the highest and lowest sales?
+5. Can historical sales data be used to forecast future sales?
+## Dataset Description
+
+This dataset was originally used in a Kaggle competition and it was provided with historical sales data for 1,115 Rossmann stores.
+
+The dataset provides information about store characteristics, daily sales performance, customer traffic, promotional activities, holidays, and competition.
+
+### Data Sources
+
+The dataset consists of the following files:
+
+| File | Description |
+|---|---|
+| `train.csv` | Historical daily sales data used for analysis and model training. |
+| `test.csv` | Store and date information used for sales prediction. |
+| `store.csv` | Additional information describing individual store characteristics. |
+
+### Features Description
+
+The dataset contains the following key variables:
+
+| Feature | Description |
+|---|---|
+| `Id` | Unique identifier representing a Store-Date combination in the test dataset. |
+| `Store` | Unique identifier for each store. |
+| `Date` | Date of the sales record. |
+| `Sales` | Daily store turnover. This is the target variable for sales prediction. |
+| `Customers` | Number of customers visiting the store on a given day. |
+| `Open` | Indicates whether the store was open (1) or closed (0). |
+| `StateHoliday` | Indicates whether the date is a state holiday: a (public holiday), b (Easter holiday), c (Christmas), or 0 (no holiday). |
+| `SchoolHoliday` | Indicates whether public schools were closed on the given date. |
+| `StoreType` | Categorizes stores into four different models: a, b, c, and d. |
+| `Assortment` | Describes the assortment level: a (basic), b (extra), and c (extended). |
+| `CompetitionDistance` | Distance in meters to the nearest competitor store. |
+| `CompetitionOpenSinceMonth` | Approximate month when the nearest competitor opened. |
+| `CompetitionOpenSinceYear` | Approximate year when the nearest competitor opened. |
+| `Promo` | Indicates whether the store is running a promotion on a given day. |
+| `Promo2` | Indicates whether the store participates in a continuous and consecutive promotion program. |
+| `Promo2SinceWeek` | Calendar week when the store started participating in Promo2. |
+| `Promo2SinceYear` | Year when the store started participating in Promo2. |
+| `PromoInterval` | Months in which Promo2 campaigns are restarted, such as Feb, May, Aug, and Nov.
+
+### Feature Categories
+
+For analytical purposes, the features can be grouped into five categories:
+
+1. **Sales Performance:** Sales, Customers, Open.
+2. **Time & Calendar:** Date, StateHoliday, SchoolHoliday.
+3. **Store Characteristics:** Store, StoreType, Assortment.
+4. **Promotional Activities:** Promo, Promo2, Promo2SinceWeek, Promo2SinceYear, PromoInterval.
+5. **Competition Factors:** CompetitionDistance, CompetitionOpenSinceMonth, CompetitionOpenSinceYear.
+
+### Target Variable
+
+The target variable is `Sales`, representing the daily turnover of each store.
+
+The main objective is to identify the factors associated with sales performance and develop predictive models to forecast future store sales.
