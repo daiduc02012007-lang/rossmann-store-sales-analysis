@@ -85,8 +85,6 @@ SQL Server was used to explore, validate, clean, and integrate the Rossmann data
 
 1. **Data Overview**
 
-Train Dataset
-
 The train.csv dataset contains historical sales records for Rossmann stores.
 
 The store.csv dataset contains additional information about individual stores.
