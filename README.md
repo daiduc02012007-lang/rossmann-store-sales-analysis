@@ -110,7 +110,31 @@ The store.csv dataset contains additional information about individual stores.
 ### 1.3 Duplicate Analysis
 <img width="1610" height="240" alt="image" src="https://github.com/user-attachments/assets/49fa82e7-0348-41fb-b92a-3fb19d5a8b53" />
 
-### 1.4 Data Distribution Analysis
+### 1.4 Data Integrity Check
+
+#### Store Uniqueness
+
+Verify the total number of stores and unique store IDs 
+to ensure that each store is represented only once 
+in the store dataset.
+
+<img width="1468" height="232" alt="image" src="https://github.com/user-attachments/assets/776f7c49-0fbf-4bf8-a3c0-43c4f6a6b6b1" />
+
+### 1.5 Invalid Value Analysis
+
+Invalid value analysis was conducted to identify values outside the expected ranges or inconsistent with business rules.
+
+#### Train dataset
+
+<img width="2508" height="100" alt="image" src="https://github.com/user-attachments/assets/d52733ca-789d-4fb0-b8fd-3d296e952e58" />
+
+#### Store dataset
+
+<img width="2600" height="306" alt="image" src="https://github.com/user-attachments/assets/a79c896d-ff5b-494b-a75b-376844405ded" />
+
+### 1.6 Data Distribution Analysis
+
+### 1.6.1 Train dataset
 
 #### Sales Performance Overview
 
@@ -134,30 +158,45 @@ promotional activities and sales performance.
 
 <img width="834" height="160" alt="image" src="https://github.com/user-attachments/assets/9ee45882-5858-498b-a83a-b447aa1712a6" />
 
-### 1.5 Data Integrity Check
+### 1.6.2 Store Dataset
 
-#### Store Uniqueness
+### Store type
 
-Verify the total number of stores and unique store IDs 
-to ensure that each store is represented only once 
-in the store dataset.
+This analysis examines the distribution of store types to identify the most and least common categories and support further sales comparisons.
 
-<img width="1468" height="232" alt="image" src="https://github.com/user-attachments/assets/776f7c49-0fbf-4bf8-a3c0-43c4f6a6b6b1" />
+<img width="890" height="248" alt="image" src="https://github.com/user-attachments/assets/2e7b015b-895a-4601-bea2-08acc95f43cc" />
 
-### 1.6 Invalid Value Analysis
+### Assortment Distribution
 
-Invalid value analysis was conducted to identify values outside the expected ranges or inconsistent with business rules.
+Analyze the distribution of product assortment types across Rossmann stores.
 
-#### Train dataset
+<img width="918" height="210" alt="image" src="https://github.com/user-attachments/assets/cc8b8cfb-c16b-44a5-b11a-ac28126806a4" />
 
-<img width="2508" height="100" alt="image" src="https://github.com/user-attachments/assets/d52733ca-789d-4fb0-b8fd-3d296e952e58" />
+### CompetitionDistance Distribution
+Analyze the distribution of stores based on their distance from the nearest competitor.
 
-#### Store dataset
+<img width="1024" height="246" alt="image" src="https://github.com/user-attachments/assets/c703f3fb-9c86-4474-99e4-503437c4dc18" />
+### Promo2 Distribution
+This analysis compares the number and proportion of stores participating and not participating in the Promo2 program.
+- Promo2 = 0: not participating in Promo2.
+- Promo2 = 1: participating  Promo2.
 
-<img width="2600" height="306" alt="image" src="https://github.com/user-attachments/assets/a79c896d-ff5b-494b-a75b-376844405ded" />
+<img width="852" height="160" alt="image" src="https://github.com/user-attachments/assets/69206d8d-af5d-4a8f-8249-a3045ad12c87" />
+
+### PromoInterval Distribution
+This analysis examines the distribution of promotional intervals among stores participating in Promo2.
+
+<img width="966" height="204" alt="image" src="https://github.com/user-attachments/assets/f17d1bf1-069c-4ac0-b8e6-b34de3d29ce0" />
+
+### Competition Opening Year Distribution
+This analysis examines when nearby competitors began operating to understand the timing of competitive entry across store locations.
+
+<img width="1122" height="1248" alt="image" src="https://github.com/user-attachments/assets/e8ce1af4-6658-46ed-85d8-20575053f546" />
 
 
 
+
+ 
 
 
 
