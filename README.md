@@ -134,7 +134,7 @@ promotional activities and sales performance.
 
 <img width="834" height="160" alt="image" src="https://github.com/user-attachments/assets/9ee45882-5858-498b-a83a-b447aa1712a6" />
 
-### 1.4 Data Integrity Check
+### 1.5 Data Integrity Check
 
 #### Store Uniqueness
 
@@ -144,7 +144,7 @@ in the store dataset.
 
 <img width="1468" height="232" alt="image" src="https://github.com/user-attachments/assets/776f7c49-0fbf-4bf8-a3c0-43c4f6a6b6b1" />
 
-### 1.5 Invalid Value Analysis
+### 1.6 Invalid Value Analysis
 
 Invalid value analysis was conducted to identify values outside the expected ranges or inconsistent with business rules.
 
