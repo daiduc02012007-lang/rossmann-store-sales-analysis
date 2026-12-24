@@ -15,15 +15,13 @@ Using SQL, Python, and Power BI, this project covers the complete data analytics
 **Project Type:** End-to-End Data Analytics
 ## Business Problem
 
-Retail businesses need to understand sales patterns and the factors affecting store performance to improve operational efficiency.
+Retail businesses face challenges in forecasting sales demand, managing inventory levels, and allocating workforce efficiently. Understanding sales patterns and the factors influencing store performance is essential to optimizing operations and maximizing revenue.
 
-This project aims to address the following business questions:
+### Project Goals
 
-1. How does sales performance vary across different stores?
-2. How do promotions influence daily sales?
-3. How do weekdays, weekends, and holidays affect sales performance?
-4. Which stores have the highest and lowest sales?
-5. Can historical sales data be used to forecast future sales?
+- **Inventory Optimization:** Reduce stockouts and overstocking through demand forecasting.
+- **Staff Allocation Efficiency:** Optimize workforce allocation based on predicted sales and customer demand.
+- **Revenue Maximization:** Identify revenue drivers and improve sales performance through data-driven decisions.
 ## Dataset Description
 
 This dataset was originally used in a Kaggle competition and it was provided with historical sales data for 1,115 Rossmann stores.
