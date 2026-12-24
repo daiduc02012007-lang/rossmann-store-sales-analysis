@@ -98,13 +98,70 @@ The store.csv dataset contains additional information about individual stores.
 
 #### Train Dataset
 
-<img width="1076" height="106" alt="image" src="https://github.com/user-attachments/assets/7f1cdb9b-0536-4ff0-a692-007e958bd86f" />
+<img width="2604" height="102" alt="image" src="https://github.com/user-attachments/assets/2845759e-a64f-4dba-b7e6-ae2bfd673020" />
 
 #### Store Dataset
 
+<img width="1076" height="106" alt="image" src="https://github.com/user-attachments/assets/7f1cdb9b-0536-4ff0-a692-007e958bd86f" />
 <img width="2090" height="106" alt="image" src="https://github.com/user-attachments/assets/4e13f29c-379b-4dfa-b047-9f5ef5e2a22b" />
 <img width="2090" height="106" alt="image" src="https://github.com/user-attachments/assets/27a57ed2-0582-4694-852f-4178e7a72450" />
 <img width="1418" height="98" alt="image" src="https://github.com/user-attachments/assets/017f2eda-11fc-4a63-8352-e1a28d06cca4" />
+
+### 1.3 Duplicate Analysis
+<img width="1610" height="240" alt="image" src="https://github.com/user-attachments/assets/49fa82e7-0348-41fb-b92a-3fb19d5a8b53" />
+
+### 1.4 Data Distribution Analysis
+
+#### Sales Performance Overview
+
+Analyze key sales metrics, including total sales, average sales, 
+minimum sales, and maximum sales across open stores.
+
+<img width="1486" height="104" alt="image" src="https://github.com/user-attachments/assets/93d6bd98-4e02-432e-9397-9289cdd9a8a4" />
+
+#### StateHoliday Distribution
+
+Examine the frequency and percentage distribution of different 
+state holiday categories.
+
+<img width="912" height="250" alt="image" src="https://github.com/user-attachments/assets/3685ca34-41e5-4ca4-9d61-bb865a989517" />
+
+#### Promotional Impact on Sales
+
+Compare average daily sales between promotional and 
+non-promotional days to explore the relationship between 
+promotional activities and sales performance.
+
+<img width="834" height="160" alt="image" src="https://github.com/user-attachments/assets/9ee45882-5858-498b-a83a-b447aa1712a6" />
+
+### 1.4 Data Integrity Check
+
+#### Store Uniqueness
+
+Verify the total number of stores and unique store IDs 
+to ensure that each store is represented only once 
+in the store dataset.
+
+<img width="1468" height="232" alt="image" src="https://github.com/user-attachments/assets/776f7c49-0fbf-4bf8-a3c0-43c4f6a6b6b1" />
+
+### 1.5 Invalid Value Analysis
+
+Invalid value analysis was conducted to identify values outside the expected ranges or inconsistent with business rules.
+
+#### Train dataset
+
+<img width="2508" height="100" alt="image" src="https://github.com/user-attachments/assets/d52733ca-789d-4fb0-b8fd-3d296e952e58" />
+
+#### Store dataset
+
+<img width="2600" height="306" alt="image" src="https://github.com/user-attachments/assets/a79c896d-ff5b-494b-a75b-376844405ded" />
+
+
+
+
+
+
+
 
 
 
