@@ -83,7 +83,9 @@ The main objective is to identify the factors associated with sales performance 
 
 SQL Server was used to explore, validate, clean, and integrate the Rossmann datasets before further analysis in Power BI and Python.
 
-1. **Data Overview**
+## 1. SQL Data Exploration
+
+### 1.1 Data Overview
 
 The train.csv dataset contains historical sales records for Rossmann stores.
 
@@ -91,4 +93,20 @@ The store.csv dataset contains additional information about individual stores.
 
 
 <img width="870" height="198" alt="image" src="https://github.com/user-attachments/assets/df23897c-0c2b-47fe-95e6-792e68403538" />
+
+### 1.2 Missing Value Analysis
+
+#### Train Dataset
+
+<img width="1076" height="106" alt="image" src="https://github.com/user-attachments/assets/7f1cdb9b-0536-4ff0-a692-007e958bd86f" />
+
+#### Store Dataset
+
+<img width="2090" height="106" alt="image" src="https://github.com/user-attachments/assets/4e13f29c-379b-4dfa-b047-9f5ef5e2a22b" />
+<img width="2090" height="106" alt="image" src="https://github.com/user-attachments/assets/27a57ed2-0582-4694-852f-4178e7a72450" />
+<img width="1418" height="98" alt="image" src="https://github.com/user-attachments/assets/017f2eda-11fc-4a63-8352-e1a28d06cca4" />
+
+
+
+
 
