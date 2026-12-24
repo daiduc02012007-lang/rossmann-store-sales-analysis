@@ -78,3 +78,16 @@ For analytical purposes, the features can be grouped into five categories:
 The target variable is `Sales`, representing the daily turnover of each store.
 
 The main objective is to identify the factors associated with sales performance and develop predictive models to forecast future store sales.
+
+### SQL Data Preparation & Analysis
+
+SQL Server was used to explore, validate, clean, and integrate the Rossmann datasets before further analysis in Power BI and Python.
+
+1. **Data Overview**
+
+Train Dataset
+
+The train.csv dataset contains historical sales records for Rossmann stores.
+The store.csv dataset contains additional information about individual stores.
+<img width="870" height="198" alt="image" src="https://github.com/user-attachments/assets/df23897c-0c2b-47fe-95e6-792e68403538" />
+
