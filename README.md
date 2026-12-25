@@ -177,6 +177,7 @@ Analyze the distribution of stores based on their distance from the nearest comp
 
 <img width="1024" height="246" alt="image" src="https://github.com/user-attachments/assets/c703f3fb-9c86-4474-99e4-503437c4dc18" />
 ### Promo2 Distribution
+
 This analysis compares the number and proportion of stores participating and not participating in the Promo2 program.
 - Promo2 = 0: not participating in Promo2.
 - Promo2 = 1: participating  Promo2.
